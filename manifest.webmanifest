@@ -1,6 +1,6 @@
 {
-  "name": "株式ゲーム 高速版",
-  "short_name": "株式ゲーム",
+  "name": "Trade Future",
+  "short_name": "Trade Future",
   "description": "実価格スタートで1秒ごとに動く株式ゲーム（高速版）",
   "lang": "ja",
   "start_url": ".",
